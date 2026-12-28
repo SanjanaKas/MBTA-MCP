@@ -1,0 +1,6 @@
+No departures from Kenmore match direction 'inbound'. Directions with service now: Green Line C West to Cleveland Circle; Green Line D West to Riverside.
+Active alerts:
+- [Station closed, severity 7/10] Green Line E Branch: Symphony station is closed for major accessibility upgrades. Riders can use Prudential or Northeastern to access E Branch service. The station is expected to reopen in 2029.
+- [Station closed, severity 7/10] Green Line C Branch: Trains are not stopping at Brandon Hall through October 30 while accessibility upgrades are being done. Riders can board or alight at either Fairbanks St or Summit Ave, which are 0.1-0.2 miles away (or a 4- to 5-minute walk) (until Sat Oct 31, 3:00 AM)
+- [Suspension, severity 7/10] Green Line: No trains between North Station & Babcock St (B), Kenmore (C+D), & Heath St (E) through October 4. Use buses between Babcock, Kenmore, Heath St (Rt 39) & Copley/Back Bay. Use Orange Line between North Station & Back Bay. (until Mon Oct 5, 3:00 AM)
+(+1 more — use service_alerts for details)

@@ -1,0 +1,3 @@
+Green Line B (Light Rail, id: Green-B)
+Directions: West to Boston College / East to Government Center
+23 stops (West to Boston College order): Government Center, Park Street, Boylston, Arlington, Copley, Hynes Convention Center, Kenmore, Blandford Street, Boston University East, Boston University Central, Amory Street, Babcock Street, Packard's Corner, Harvard Avenue, Griggs Street, Allston Street, Warren Street, Washington Street, Sutherland Road, Chiswick Road, Chestnut Hill Avenue, South Street, Boston College
